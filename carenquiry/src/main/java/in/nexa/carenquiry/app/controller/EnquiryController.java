@@ -17,7 +17,6 @@ public class EnquiryController {
 	
 	@PostMapping("/save")
 	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) {
-		
 	Enquiry save=	esi.saveAll(enquiry);
 		return save;
 		
