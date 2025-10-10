@@ -10,7 +10,7 @@ public interface EnquiryServiceI {
 
 	public void deleteAllCustomers();   
 
-	public List<Enquiry> getAllEnquiry();
+	public List<Enquiry> getAllEnquiry(); 
 
 
 	public Enquiry getSingleCustomer(int customerId);

@@ -21,7 +21,7 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 		Enquiry save= er.save(enquiry);
 		return save;
 	}
-
+ 
 	@Override
 	public void deleteAllCustomers(){
 		er.deleteAll();  
