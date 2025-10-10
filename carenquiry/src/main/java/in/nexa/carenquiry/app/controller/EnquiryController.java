@@ -22,9 +22,9 @@ public class EnquiryController {
 	EnquiryServiceI esi;
 	
 	@PostMapping("/save")
-	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) {
+	public ResponseEntity<Enquiry> saveEnquiry(@RequestBody Enquiry enquiry) {
 	Enquiry save=	esi.saveAll(enquiry);
-		return save;
+		return new ResponseEntity<Enquiry>(save, HttpStatus.CREATED);
 	}
 	
 	@DeleteMapping("/deleteAll")
