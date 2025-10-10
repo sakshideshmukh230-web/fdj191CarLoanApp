@@ -23,7 +23,6 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	@Override
 	public void deleteAllCustomers() {
 		er.deleteAll(); 
-		System.out.println("Data deleted");
 	}
 	
 	
