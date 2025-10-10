@@ -1,6 +1,9 @@
 package in.nexa.carenquiry.app.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
@@ -19,7 +22,13 @@ public class EnquiryController {
 	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) {
 	Enquiry save=	esi.saveAll(enquiry);
 		return save;
-		
 	}
+	
+	@DeleteMapping("/deleteAll")
+	public ResponseEntity<String> deleteAllCustomers() {
+	    esi.deleteAllCustomers();
+		return new ResponseEntity<String>("All Customeres Deleted Successfully",HttpStatus.OK);
+	}
+
 
 }

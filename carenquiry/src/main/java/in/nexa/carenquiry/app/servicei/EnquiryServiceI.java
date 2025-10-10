@@ -6,4 +6,6 @@ public interface EnquiryServiceI {
 
 	public Enquiry saveAll(Enquiry enquiry);
 
+	public void deleteAllCustomers();
+
 }
