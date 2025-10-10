@@ -11,7 +11,7 @@ import in.nexa.carenquiry.app.servicei.EnquiryServiceI;
 
 @Service
 public class EnquiryServiceImpl implements EnquiryServiceI {
-
+ 
 	
 	@Autowired
 	EnquiryRepository er;

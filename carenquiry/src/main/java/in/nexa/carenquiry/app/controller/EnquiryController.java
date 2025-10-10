@@ -39,7 +39,6 @@ public class EnquiryController {
 	public ResponseEntity<Enquiry> getAllEnquiry()
 	{
 		List<Enquiry> enquiry= esi.getAllEnquiry();
-		
 		return new ResponseEntity<Enquiry>(HttpStatus.OK);
 	}
 }

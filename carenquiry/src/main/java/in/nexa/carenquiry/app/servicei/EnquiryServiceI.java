@@ -4,7 +4,7 @@ import java.util.List;
 
 import in.nexa.carenquiry.app.model.Enquiry;
 
-public interface EnquiryServiceI {
+public interface EnquiryServiceI { 
 
 	public Enquiry saveAll(Enquiry enquiry);
 
