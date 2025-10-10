@@ -14,5 +14,4 @@ public interface EnquiryServiceI {
 
 	public Enquiry getSingleCustomer(int customerId);
 
-
 }
