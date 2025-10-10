@@ -38,5 +38,4 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 		return er.findById(customerId).get();
 	}
 	
-	
 }

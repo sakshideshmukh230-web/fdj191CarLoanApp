@@ -53,5 +53,4 @@ public class EnquiryController {
 		  return new ResponseEntity<Enquiry>(enquiry,HttpStatus.OK);
 	  }
 	 
-	  
 }
