@@ -44,7 +44,7 @@ public class EnquiryController {
 	
 	@GetMapping("/getpendingenquiry")
 	public ResponseEntity<List> pendingEnquiry()
-
+ 
 	{
 		List eq = esi.pendingEnquiry();
 		
