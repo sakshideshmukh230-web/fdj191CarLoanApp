@@ -1,5 +1,7 @@
 package in.nexa.carenquiry.app.serviceimpl;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -9,7 +11,7 @@ import in.nexa.carenquiry.app.servicei.EnquiryServiceI;
 
 @Service
 public class EnquiryServiceImpl implements EnquiryServiceI {
-
+ 
 	
 	@Autowired
 	EnquiryRepository er;
@@ -18,6 +20,22 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	public Enquiry saveAll(Enquiry enquiry) {
 		Enquiry save= er.save(enquiry);
 		return save;
+	}
+
+	@Override
+	public void deleteAllCustomers(){
+		er.deleteAll();  
+	}
+	
+	@Override
+	public List<Enquiry> getAllEnquiry() {
+		return er.findAll();
+	}
+
+	@Override
+	public Enquiry getSingleCustomer(int customerId) 
+	{
+		return er.findById(customerId).get();
 	}
 	
 	
