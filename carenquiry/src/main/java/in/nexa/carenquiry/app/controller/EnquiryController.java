@@ -41,4 +41,14 @@ public class EnquiryController {
 		List<Enquiry> enquiry= esi.getAllEnquiry();
 		return new ResponseEntity<Enquiry>(HttpStatus.OK);
 	}
+	
+	@GetMapping("/getpendingenquiry")
+	public ResponseEntity<List> pendingEnquiry()
+
+	{
+		List eq = esi.pendingEnquiry();
+		
+		return new ResponseEntity<List>(eq, HttpStatus.OK);
+	}
+
 }

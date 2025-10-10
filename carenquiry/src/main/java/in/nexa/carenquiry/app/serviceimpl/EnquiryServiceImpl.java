@@ -31,6 +31,12 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	public List<Enquiry> getAllEnquiry() {
 		return er.findAll();
 	}
+
+	@Override
+	public List pendingEnquiry() {
+	
+		return 	er.findByEnquiryStatus("Pending");
+	}
 	
 	
 	

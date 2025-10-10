@@ -12,5 +12,7 @@ public interface EnquiryServiceI {
 
 	public List<Enquiry> getAllEnquiry();
 
+	public List pendingEnquiry();
+
 
 }
