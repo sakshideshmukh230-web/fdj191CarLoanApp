@@ -10,8 +10,12 @@ public interface EnquiryServiceI {
 
 	public void deleteAllCustomers();   
 
-	public List<Enquiry> getAllEnquiry();
+	public List<Enquiry> getAllEnquiry(); 
+
+	public Enquiry deletecustomerId(int customerId);
 
 	public Enquiry getSingleCustomer(int customerId);
+
+	public List pendingEnquiry();
 
 }

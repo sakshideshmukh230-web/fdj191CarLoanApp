@@ -34,8 +34,6 @@ public class EnquiryController {
 	public ResponseEntity<String> deleteAllCustomers() {
 	    esi.deleteAllCustomers();
 		return new ResponseEntity<String>("All Customeres Deleted Successfully",HttpStatus.OK);
-		  
-
 	}
 	
 	@GetMapping("/getAll")
@@ -45,6 +43,13 @@ public class EnquiryController {
 		return new ResponseEntity<Enquiry>(HttpStatus.OK);
 	}
 	
+
+	@DeleteMapping("/deletecustomerId/{customerId}")
+	public void deletecustomerId(@PathVariable("customerId") int customerId) {
+	    System.out.println(customerId);
+	    esi.deletecustomerId(customerId);
+	}
+
 	  @GetMapping("/getsinglecustomer/{customerId}")
 	  public ResponseEntity<Enquiry> getSingleCustomer(@PathVariable("customerId")int customerId)
 	  {
@@ -53,5 +58,13 @@ public class EnquiryController {
 		  return new ResponseEntity<Enquiry>(enquiry,HttpStatus.OK);
 	  }
 	 
-
+	@GetMapping("/getpendingenquiry")
+	public ResponseEntity<List> pendingEnquiry()
+ 
+	{
+		List eq = esi.pendingEnquiry();
+		
+		return new ResponseEntity<List>(eq, HttpStatus.OK);
+  }
 }
+
