@@ -21,8 +21,8 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	}
 
 	@Override
-	public void deleteAllCustomers() {
-		er.deleteAll(); 
+	public void deleteAllCustomers(){
+		er.deleteAll();  
 	}
 	
 	

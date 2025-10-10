@@ -28,7 +28,7 @@ public class EnquiryController {
 	public ResponseEntity<String> deleteAllCustomers() {
 	    esi.deleteAllCustomers();
 		return new ResponseEntity<String>("All Customeres Deleted Successfully",HttpStatus.OK);
-		 
+		  
 	}
 
 
