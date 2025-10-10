@@ -46,6 +46,12 @@ public class EnquiryController {
 	}
 	
 
+	@DeleteMapping("/deletecustomerId/{customerId}")
+	public void deletecustomerId(@PathVariable("customerId") int customerId) {
+	    System.out.println(customerId);
+	    esi.deletecustomerId(customerId);
+	}
+
 	  @GetMapping("/getsinglecustomer/{customerId}")
 	  public ResponseEntity<Enquiry> getSingleCustomer(@PathVariable("customerId")int customerId)
 	  {
@@ -63,6 +69,7 @@ public class EnquiryController {
 		
 		return new ResponseEntity<List>(eq, HttpStatus.OK);
 	}
+
 
 
 

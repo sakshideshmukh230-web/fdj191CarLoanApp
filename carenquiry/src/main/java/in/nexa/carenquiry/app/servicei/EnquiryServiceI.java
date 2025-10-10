@@ -12,6 +12,8 @@ public interface EnquiryServiceI {
 
 	public List<Enquiry> getAllEnquiry(); 
 
+	public Enquiry deletecustomerId(int customerId);
+
 
 	public Enquiry getSingleCustomer(int customerId);
 
