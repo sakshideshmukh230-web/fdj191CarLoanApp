@@ -12,7 +12,12 @@ public interface EnquiryServiceI {
 
 	public List<Enquiry> getAllEnquiry();
 
+
 	public Enquiry getSingleCustomer(int customerId);
+
+	public List pendingEnquiry();
+
+
 
 
 }

@@ -45,6 +45,7 @@ public class EnquiryController {
 		return new ResponseEntity<Enquiry>(HttpStatus.OK);
 	}
 	
+
 	  @GetMapping("/getsinglecustomer/{customerId}")
 	  public ResponseEntity<Enquiry> getSingleCustomer(@PathVariable("customerId")int customerId)
 	  {
@@ -53,4 +54,15 @@ public class EnquiryController {
 		  return new ResponseEntity<Enquiry>(enquiry,HttpStatus.OK);
 	  }
 	 
+
+	@GetMapping("/getpendingenquiry")
+	public ResponseEntity<List> pendingEnquiry()
+
+	{
+		List eq = esi.pendingEnquiry();
+		
+		return new ResponseEntity<List>(eq, HttpStatus.OK);
+	}
+
+
 }

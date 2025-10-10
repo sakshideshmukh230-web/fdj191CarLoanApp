@@ -33,9 +33,17 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	}
 
 	@Override
-	public Enquiry getSingleCustomer(int customerId) 
+    public Enquiry getSingleCustomer(int customerId) 
 	{
 		return er.findById(customerId).get();
 	}
+
+	public List pendingEnquiry() {
+	
+		return 	er.findByEnquiryStatus("Pending");
+	}
+	
+	
+
 	
 }
