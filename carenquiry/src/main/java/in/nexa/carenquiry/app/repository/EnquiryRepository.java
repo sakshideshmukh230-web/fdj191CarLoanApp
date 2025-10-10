@@ -10,6 +10,8 @@ import in.nexa.carenquiry.app.model.Enquiry;
 @Repository
 public interface EnquiryRepository extends JpaRepository<Enquiry, Integer>{
 
+
 public 	List findByEnquiryStatus(String string);
+
 
 }

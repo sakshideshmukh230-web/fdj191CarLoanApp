@@ -14,11 +14,8 @@ public interface EnquiryServiceI {
 
 	public Enquiry deletecustomerId(int customerId);
 
-
 	public Enquiry getSingleCustomer(int customerId);
 
 	public List pendingEnquiry();
-
-
 
 }
