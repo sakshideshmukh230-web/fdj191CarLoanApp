@@ -5,6 +5,8 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.DeleteMapping;
+
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -24,16 +26,33 @@ public class EnquiryController {
 	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) {
 	Enquiry save=	esi.saveAll(enquiry);
 		return save;
-		
 	}
 	
-	
+	@DeleteMapping("/deleteAll")
+	public ResponseEntity<String> deleteAllCustomers() {
+	    esi.deleteAllCustomers();
+		return new ResponseEntity<String>("All Customeres Deleted Successfully",HttpStatus.OK);
+		  
+	}
+
+
 	@GetMapping("/getAll")
 	public ResponseEntity<Enquiry> getAllEnquiry()
 	{
 		List<Enquiry> enquiry= esi.getAllEnquiry();
-		
-		return new ResponseEntity<Enquiry>(HttpStatus.ACCEPTED);
+		return new ResponseEntity<Enquiry>(HttpStatus.OK);
 	}
+	
+	@GetMapping("/getpendingenquiry")
+	public ResponseEntity<List> pendingEnquiry()
+
+	{
+		List eq = esi.pendingEnquiry();
+		
+		return new ResponseEntity<List>(eq, HttpStatus.OK);
+	}
+	
+	
+	
 
 }

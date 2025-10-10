@@ -11,7 +11,7 @@ import in.nexa.carenquiry.app.servicei.EnquiryServiceI;
 
 @Service
 public class EnquiryServiceImpl implements EnquiryServiceI {
-
+ 
 	
 	@Autowired
 	EnquiryRepository er;
@@ -24,8 +24,20 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 
 	@Override
 	public List<Enquiry> getAllEnquiry() {
-		// TODO Auto-generated method stub
+
 		return er.findAll();
+	}
+
+	public void deleteAllCustomers(){
+		er.deleteAll();  
+	}
+
+
+	@Override
+	public List pendingEnquiry() {
+	
+		return 	er.findByEnquiryStatus("Pending");
+
 	}
 	
 	
