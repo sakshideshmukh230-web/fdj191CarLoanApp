@@ -31,6 +31,12 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	public List<Enquiry> getAllEnquiry() {
 		return er.findAll();
 	}
+
+	@Override
+	public Enquiry deletecustomerId(int customerId) {
+		return er.findById(customerId).get();
+		
+	}
 	
 	
 	
