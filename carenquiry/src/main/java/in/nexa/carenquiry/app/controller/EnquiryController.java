@@ -16,10 +16,12 @@ public class EnquiryController {
 	EnquiryServiceI esi;
 	
 	@PostMapping("/save")
-	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) {
-	Enquiry save=	esi.saveAll(enquiry);
+	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) 
+	{
+	    Enquiry save=	esi.saveAll(enquiry);
 		return save;
-		
 	}
+	
+	
 
 }
