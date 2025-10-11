@@ -43,7 +43,7 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
     public Enquiry getSingleCustomer(int customerId) 
 	{
 		return er.findById(customerId).get();
-	}
+	} 
 
   @Override
 	public List pendingEnquiry() {

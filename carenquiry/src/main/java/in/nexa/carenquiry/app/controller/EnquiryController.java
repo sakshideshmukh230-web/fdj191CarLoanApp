@@ -27,7 +27,6 @@ public class EnquiryController {
 	{
 	    Enquiry save=	esi.saveAll(enquiry);
 		return save;
-
 	}
 	
 	@DeleteMapping("/deleteAll")
