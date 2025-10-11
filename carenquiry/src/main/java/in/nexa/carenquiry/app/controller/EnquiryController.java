@@ -27,7 +27,6 @@ public class EnquiryController {
 	{
 	    Enquiry save=	esi.saveAll(enquiry);
 		return save;
-
 	}
 	
 	@DeleteMapping("/deleteAll")
@@ -37,10 +36,10 @@ public class EnquiryController {
 	}
 	
 	@GetMapping("/getAll")
-	public ResponseEntity<Enquiry> getAllEnquiry()
+	public ResponseEntity<List<Enquiry>> getAllEnquiry()
 	{
 		List<Enquiry> enquiry= esi.getAllEnquiry();
-		return new ResponseEntity<Enquiry>(HttpStatus.OK);
+		return new ResponseEntity<List<Enquiry>>(enquiry,HttpStatus.OK);
 	}
 	
 
