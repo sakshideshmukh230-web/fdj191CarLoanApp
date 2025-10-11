@@ -33,9 +33,8 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	}
 
 	@Override
-
-	public Enquiry deletecustomerId(int customerId) {
-		return er.findById(customerId).get();
+	public void deletecustomerId(int customerId) {
+		 er.deleteById(customerId);
 		
 	}
 
