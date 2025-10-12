@@ -27,22 +27,19 @@ public class EnquiryController {
 	{
 	    Enquiry save=	esi.saveAll(enquiry);
 		return save;
-
 	}
 	
 	@DeleteMapping("/deleteAll")
 	public ResponseEntity<String> deleteAllCustomers() {
 	    esi.deleteAllCustomers();
 		return new ResponseEntity<String>("All Customeres Deleted Successfully",HttpStatus.OK);
-		  
-
 	}
 	
 	@GetMapping("/getAll")
-	public ResponseEntity<Enquiry> getAllEnquiry()
+	public ResponseEntity<List<Enquiry>> getAllEnquiry()
 	{
 		List<Enquiry> enquiry= esi.getAllEnquiry();
-		return new ResponseEntity<Enquiry>(HttpStatus.OK);
+		return new ResponseEntity<List<Enquiry>>(enquiry,HttpStatus.OK);
 	}
 	
 
@@ -60,7 +57,6 @@ public class EnquiryController {
 		  return new ResponseEntity<Enquiry>(enquiry,HttpStatus.OK);
 	  }
 	 
-
 	@GetMapping("/getpendingenquiry")
 	public ResponseEntity<List> pendingEnquiry()
  
@@ -68,11 +64,6 @@ public class EnquiryController {
 		List eq = esi.pendingEnquiry();
 		
 		return new ResponseEntity<List>(eq, HttpStatus.OK);
-		
 	}
-
-
-
-
 }
 
