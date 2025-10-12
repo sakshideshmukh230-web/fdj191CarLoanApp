@@ -64,6 +64,6 @@ public class EnquiryController {
 		List eq = esi.pendingEnquiry();
 		
 		return new ResponseEntity<List>(eq, HttpStatus.OK);
-  }
+	}
 }
 
