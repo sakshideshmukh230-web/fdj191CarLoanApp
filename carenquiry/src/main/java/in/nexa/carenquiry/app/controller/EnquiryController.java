@@ -36,6 +36,10 @@ public class EnquiryController {
 		
 	}
 	 
+	public void m2() {
+		
+		
+	}
 	@PostMapping("/save")
 
 	public ResponseEntity<Enquiry> saveEnquiry(@RequestBody Enquiry enquiry) {
