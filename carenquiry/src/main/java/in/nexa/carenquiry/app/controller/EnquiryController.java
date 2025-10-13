@@ -31,6 +31,11 @@ public class EnquiryController {
 	int d = 102;
 	
 	int e =50;
+	
+	public void m1() {
+		System.out.println("M1 method");
+	}
+	 
 	@PostMapping("/save")
 
 	public ResponseEntity<Enquiry> saveEnquiry(@RequestBody Enquiry enquiry) {
