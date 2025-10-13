@@ -21,6 +21,8 @@ public class EnquiryController {
 	
 	@Autowired
 	EnquiryServiceI esi;
+
+	int a= 10;
 	
 	@PostMapping("/save")
 	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) 
