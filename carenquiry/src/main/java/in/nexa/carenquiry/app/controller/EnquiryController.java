@@ -22,30 +22,12 @@ public class EnquiryController {
 	@Autowired
 	EnquiryServiceI esi;
 
-	int a= 10;
-	
-	int b =80;
-	
-	int c= 101;
-	
-	int d = 102;
-	
-	int e =50;
-	
-	int f = 85;
-
-	public void m1() {
-		
-	}
-	 
 
 	@PostMapping("/save")
 
 	public ResponseEntity<Enquiry> saveEnquiry(@RequestBody Enquiry enquiry) {
 	Enquiry save=	esi.saveAll(enquiry);
 		return new ResponseEntity<Enquiry>(save, HttpStatus.CREATED);
-
-
 
 	}
 	
