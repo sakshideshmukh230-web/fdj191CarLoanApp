@@ -21,13 +21,20 @@ public class EnquiryController {
 	
 	@Autowired
 	EnquiryServiceI esi;
+
+	int a= 10;
+	
+	int b =80;
+	
+	int c= 101;
+	
+	int d = 102;
 	
 	@PostMapping("/save")
 	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) 
 	{
 	    Enquiry save=	esi.saveAll(enquiry);
 		return save;
-
 	}
 	
 	@DeleteMapping("/deleteAll")
@@ -37,10 +44,10 @@ public class EnquiryController {
 	}
 	
 	@GetMapping("/getAll")
-	public ResponseEntity<Enquiry> getAllEnquiry()
+	public ResponseEntity<List<Enquiry>> getAllEnquiry()
 	{
 		List<Enquiry> enquiry= esi.getAllEnquiry();
-		return new ResponseEntity<Enquiry>(HttpStatus.OK);
+		return new ResponseEntity<List<Enquiry>>(enquiry,HttpStatus.OK);
 	}
 	
 
@@ -65,6 +72,6 @@ public class EnquiryController {
 		List eq = esi.pendingEnquiry();
 		
 		return new ResponseEntity<List>(eq, HttpStatus.OK);
-  }
+	}
 }
 
