@@ -24,6 +24,8 @@ public class EnquiryController {
 
 	int a= 10;
 	
+	int b =80;
+	
 	@PostMapping("/save")
 	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) 
 	{
