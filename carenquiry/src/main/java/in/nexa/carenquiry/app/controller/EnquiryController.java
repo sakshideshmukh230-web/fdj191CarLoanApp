@@ -33,7 +33,7 @@ public class EnquiryController {
 	int e =50;
 	
 	public void m1() {
-		System.out.println("M1 method");
+		
 	}
 	 
 	@PostMapping("/save")
