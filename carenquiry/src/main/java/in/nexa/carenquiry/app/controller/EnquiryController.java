@@ -31,11 +31,19 @@ public class EnquiryController {
 	int d = 102;
 	
 	int e =50;
+	
+	public void m1() {
+		
+	}
+	 
 	@PostMapping("/save")
-	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) 
-	{
-	    Enquiry save=	esi.saveAll(enquiry);
-		return save;
+
+	public ResponseEntity<Enquiry> saveEnquiry(@RequestBody Enquiry enquiry) {
+	Enquiry save=	esi.saveAll(enquiry);
+		return new ResponseEntity<Enquiry>(save, HttpStatus.CREATED);
+
+
+
 	}
 	
 	@DeleteMapping("/deleteAll")
