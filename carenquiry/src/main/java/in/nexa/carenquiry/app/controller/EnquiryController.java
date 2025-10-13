@@ -21,28 +21,42 @@ public class EnquiryController {
 	
 	@Autowired
 	EnquiryServiceI esi;
+
+	int a= 10;
 	
+	int b =80;
+	
+	int c= 101;
+	
+	int d = 102;
+	
+	int e =50;
 	@PostMapping("/save")
+<<<<<<< HEAD
 
 	public ResponseEntity<Enquiry> saveEnquiry(@RequestBody Enquiry enquiry) {
 	Enquiry save=	esi.saveAll(enquiry);
 		return new ResponseEntity<Enquiry>(save, HttpStatus.CREATED);
 
+=======
+	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) 
+	{
+	    Enquiry save=	esi.saveAll(enquiry);
+		return save;
+>>>>>>> branch 'main' of https://github.com/sakshideshmukh230-web/fdj191CarLoanApp.git
 	}
 	
 	@DeleteMapping("/deleteAll")
 	public ResponseEntity<String> deleteAllCustomers() {
 	    esi.deleteAllCustomers();
 		return new ResponseEntity<String>("All Customeres Deleted Successfully",HttpStatus.OK);
-		  
-
 	}
 	
 	@GetMapping("/getAll")
-	public ResponseEntity<Enquiry> getAllEnquiry()
+	public ResponseEntity<List<Enquiry>> getAllEnquiry()
 	{
 		List<Enquiry> enquiry= esi.getAllEnquiry();
-		return new ResponseEntity<Enquiry>(HttpStatus.OK);
+		return new ResponseEntity<List<Enquiry>>(enquiry,HttpStatus.OK);
 	}
 	
 
@@ -60,7 +74,6 @@ public class EnquiryController {
 		  return new ResponseEntity<Enquiry>(enquiry,HttpStatus.OK);
 	  }
 	 
-
 	@GetMapping("/getpendingenquiry")
 	public ResponseEntity<List> pendingEnquiry()
  
@@ -69,9 +82,5 @@ public class EnquiryController {
 		
 		return new ResponseEntity<List>(eq, HttpStatus.OK);
 	}
-
-
-
-
 }
 

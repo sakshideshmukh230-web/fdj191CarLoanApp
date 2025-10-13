@@ -20,7 +20,7 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	public Enquiry saveAll(Enquiry enquiry) {
 		Enquiry save= er.save(enquiry);
 		return save;
-	}
+	} 
  
 	@Override
 	public void deleteAllCustomers(){
@@ -33,9 +33,8 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
 	}
 
 	@Override
-
-	public Enquiry deletecustomerId(int customerId) {
-		return er.findById(customerId).get();
+	public void deletecustomerId(int customerId) {
+		 er.deleteById(customerId);
 		
 	}
 
@@ -43,15 +42,12 @@ public class EnquiryServiceImpl implements EnquiryServiceI {
     public Enquiry getSingleCustomer(int customerId) 
 	{
 		return er.findById(customerId).get();
-	}
+	} 
 
   @Override
 	public List pendingEnquiry() {
-
-	
 		return 	er.findByEnquiryStatus("Pending");
 	}
-	
+}
 	
 
-	}
