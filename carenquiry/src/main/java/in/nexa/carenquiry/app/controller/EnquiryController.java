@@ -38,7 +38,7 @@ public class EnquiryController {
 	 
 	public void m2() {
 		
-		
+	System.out.println("m2");	
 	}
 	@PostMapping("/save")
 
