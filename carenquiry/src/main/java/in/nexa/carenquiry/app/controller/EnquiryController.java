@@ -32,18 +32,13 @@ public class EnquiryController {
 	
 	int e =50;
 	@PostMapping("/save")
-<<<<<<< HEAD
 
 	public ResponseEntity<Enquiry> saveEnquiry(@RequestBody Enquiry enquiry) {
 	Enquiry save=	esi.saveAll(enquiry);
 		return new ResponseEntity<Enquiry>(save, HttpStatus.CREATED);
 
-=======
-	public Enquiry saveEnquiry(@RequestBody Enquiry enquiry) 
-	{
-	    Enquiry save=	esi.saveAll(enquiry);
-		return save;
->>>>>>> branch 'main' of https://github.com/sakshideshmukh230-web/fdj191CarLoanApp.git
+
+
 	}
 	
 	@DeleteMapping("/deleteAll")
